@@ -1,0 +1,18 @@
+How it works
+1. The camera captures one frame at a time
+2. A face detection model (YuNet) finds where the faces are
+3. Each face area is blurred using Gaussian blur
+4. The result is shown live. Press `q` to quit
+
+Tools used
+Python, OpenCV, YuNet face detection model
+
+How to run
+1. `pip install opencv-python`
+2. Download `face_detection_yunet_2026may.onnx` from the OpenCV Zoo into the same folder
+3. `python blur-cam.py`
+
+ What I learned
+- A video is many images shown quickly
+- Face detection returns a box around each face
+- Blur is not perfect anonymisation, as other features can still identify someone
